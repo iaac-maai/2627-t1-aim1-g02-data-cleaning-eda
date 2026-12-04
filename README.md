@@ -16,7 +16,7 @@ Which physical characteristics of a house (size, construction quality, age, base
 ## Repository structure
 
 ```
-2-day1-assignment/
+2627-t1-aim1-g02-data-cleaning-eda/
 ├── data/                  # Not tracked by git; the dataset is downloaded by the notebook
 ├── figures/               # Figures exported by the notebook (PNG)
 ├── notebook/
@@ -31,8 +31,8 @@ Which physical characteristics of a house (size, construction quality, age, base
 1. Install Python 3.12 and clone the repository:
 
    ```bash
-   git clone https://github.com/iaac-maai/2-day1-assignment.git
-   cd 2-day1-assignment
+   git clone https://github.com/iaac-maai/2627-t1-aim1-g02-data-cleaning-eda.git
+   cd 2627-t1-aim1-g02-data-cleaning-eda
    ```
 
 2. Create a virtual environment and install the dependencies:
